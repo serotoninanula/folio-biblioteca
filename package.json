@@ -1,0 +1,28 @@
+{
+  "name": "folio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test api.test.js",
+    "start": "npm run build && node server.js",
+    "build": "esbuild ui.jsx --bundle --minify --outfile=public/app.js",
+    "e2e": "node recorrido.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "supertest": "^7.3.2"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "private": "true"
+}
