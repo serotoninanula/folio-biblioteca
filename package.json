@@ -1,10 +1,10 @@
 {
   "name": "folio",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Catálogo y circulación de biblioteca en React, Express y SQLite",
+  "main": "server.js",
   "scripts": {
-    "test": "node --test api.test.js",
+    "test": "node --test --test-reporter=spec api.test.js",
     "start": "npm run build && node server.js",
     "build": "esbuild ui.jsx --bundle --minify --outfile=public/app.js",
     "e2e": "node recorrido.js"
@@ -24,5 +24,5 @@
   "engines": {
     "node": ">=24"
   },
-  "private": "true"
+  "private": true
 }
